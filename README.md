@@ -21,7 +21,7 @@ Para garantir que as respostas fossem didáticas, precisas e estritamente basead
 
 ## 🔗 Link do Notebook Compartilhado
 
-* **Acesse o NotebookLM:** [https://notebook.google.com/notebook/81a33bda-e8fe-4065-8f1a-0029ef1f4221]
+* **Acesse o NotebookLM:** [Guia Pratico de Cibersegurança](https://notebook.google.com/notebook/81a33bda-e8fe-4065-8f1a-0029ef1f4221)
 
 ---
 
